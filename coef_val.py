@@ -9,8 +9,7 @@ position-dependent speed reduction formula used for urban vehicle routing:
 It evaluates 16 values (1.0 to 2.5) using urban-mobility-specific criteria,
 showing that 1.5 is near-optimal for realistic variability and numerical stability.
 
-Author: [Your Name]
-Date: [Today's Date]
+Author: [Mohamed Amine Marzouk]
 """
 
 import numpy as np
